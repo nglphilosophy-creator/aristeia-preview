@@ -1,0 +1,368 @@
+name,department,note,appears_in
+Alan Hájek,ANU,,philosophers_annual
+Daniel Muñoz,ANU,,philosophers_annual
+Kim Sterelny,ANU,,philosophers_annual
+Luca Incurvati,Amsterdam,,sanders_prizes
+Anthony Gillies,Arizona,,philosophers_annual
+Jonathan Weinberg,Arizona,,citations
+Ian Shane Peebles,Arizona State,,philosophers_annual
+Shyam Nair,Arizona State,,philosophers_annual
+Patrick Girard,Auckland,,philosophers_annual
+Caleb Perl,Australian Catholic,,sanders_prizes
+Carl Hoefer,Barcelona,,book_prizes
+John Morrison,Barnard / Columbia,,sanders_prizes
+Charity Anderson,Baylor,,sanders_prizes
+Yoaav Isaacs,Baylor,,philosophers_annual
+Olivier Roy,Bayreuth,,philosophers_annual
+Alva Noë,Berkeley,,book_prizes
+Ezra Rubenstein,Berkeley,,philosophers_annual; sanders_prizes
+John MacFarlane,Berkeley,,citations
+Niko Kolodny,Berkeley,,citations
+Seth Yalcin,Berkeley,,philosophers_annual
+Shamik Dasgupta,Berkeley,,citations; philosophers_annual; sanders_prizes
+Snow Zhang,Berkeley,,philosophers_annual
+Verónica Gómez Sánchez,Berkeley,,philosophers_annual; sanders_prizes
+Austen McDougal,Binghamton,,sanders_prizes
+Nicole Hassoun,Binghamton,,book_prizes
+Alex Silk,Birmingham,,sanders_prizes
+Lisa Bortolotti,Birmingham,,book_prizes
+Martin Pickup,Birmingham,,sanders_prizes
+Michael Forster,Bonn,,philosophers_annual
+Jean-Luc Solère,Boston College,,philosophers_annual
+Paul Katsafanas,Boston University,,philosophers_annual
+Jason Konek,Bristol,,sanders_prizes
+Samir Okasha,Bristol,,book_prizes; philosophers_annual
+C. S. Jenkins,British Columbia,,citations
+Dominic McIver Lopes,British Columbia,,book_prizes
+David Christensen,Brown,,citations
+James Dreier,Brown,,philosophers_annual
+Joshua Schechter,Brown,,philosophers_annual
+Carol C. Gould,CUNY Graduate Center,,book_prizes
+Eric Mandelbaum,CUNY Graduate Center,,philosophers_annual
+Jonathan Gilmore,CUNY Graduate Center,,book_prizes
+David Liebesman,Calgary,,philosophers_annual
+Jessie Munton,Cambridge,,sanders_prizes
+Anna Alexandrova,Cambridge (HPS),,book_prizes
+Francesca Zaffora Blando,Carnegie Mellon,,philosophers_annual
+Marshall Bierson,Catholic University of America,,sanders_prizes
+Ray Briggs,Chicago,,philosophers_annual; sanders_prizes
+Daniel Jacobson,Colorado Boulder,,philosophers_annual
+Julia Staffel,Colorado Boulder,,book_prizes
+Mi-Kyoung Lee,Colorado Boulder,,book_prizes
+Michael Huemer,Colorado Boulder,,citations; cyclers
+Robert Pasnau,Colorado Boulder,,cyclers
+Justin Clarke-Doane,Columbia,,philosophers_annual
+Melissa Fusco,Columbia,,philosophers_annual
+David Shoemaker,Cornell,,cyclers
+John M. Doris,Cornell,,book_prizes
+Kate Manne,Cornell,,book_prizes
+Shaun Nichols,Cornell,,citations; philosophers_annual
+Raphaële Andrault,ENS de Lyon,,book_prizes
+Berislav Marušić,Edinburgh,,book_prizes; philosophers_annual; sanders_prizes
+Mahrad Almotahari,Edinburgh,,sanders_prizes
+Mazviita Chirimuuta,Edinburgh,,book_prizes
+Michela Massimi,Edinburgh,,book_prizes
+Ada Bronowski,Erasmus Rotterdam,,book_prizes
+Alfred Mele,Florida State,,book_prizes
+John Schwenkler,Florida State,,sanders_prizes
+Ralf Bader,Fribourg,,sanders_prizes
+Olúfémi O. Táíwò,Georgetown,,book_prizes; philosophers_annual
+David Boylan,Glasgow,,cyclers
+J. Adam Carter,Glasgow,,philosophers_annual
+Stephan Leuenberger,Glasgow,,sanders_prizes
+Ursula Renz,Graz,,book_prizes
+Han Thomas Adriaenssen,Groningen,,book_prizes
+Lodi Nauta,Groningen,,book_prizes
+Marc Pauly,Groningen,,philosophers_annual
+Ned Hall,Harvard,,book_prizes
+P. Quinn White,Harvard,,philosophers_annual
+Selim Berker,Harvard,,philosophers_annual
+Susanna Rinard,Harvard,,philosophers_annual
+Aaron Segal,Hebrew University,,sanders_prizes
+Maria Lasonen-Aarnio,Helsinki,,citations; sanders_prizes
+Simon Goldstein,Hong Kong,,sanders_prizes
+Andrew Brenner,Hong Kong Baptist,,sanders_prizes
+Shelley Weinberg,Illinois,,book_prizes
+Carrie Figdor,Iowa,,book_prizes
+Ben Holguín,Johns Hopkins,,philosophers_annual
+Ian Phillips,Johns Hopkins,,philosophers_annual
+Jeremy Goodman,Johns Hopkins,,sanders_prizes
+Monique Wonderly,Johns Hopkins,,philosophers_annual
+Bradford Cokelet,Kansas,,philosophers_annual
+Eileen Nutting,Kansas,,sanders_prizes
+Tim Sundell,Kentucky,,citations
+Elselijn Kingma,King's College London,,philosophers_annual
+Christian List,LMU Munich,,book_prizes; citations
+Hannes Leitgeb,LMU Munich,,philosophers_annual
+Alex Voorhoeve,LSE,,philosophers_annual
+Campbell Brown,LSE,,philosophers_annual
+Liam Kofi Bright,LSE,,philosophers_annual
+Remco Heesen,LSE,,philosophers_annual
+Richard Bradley,LSE,,philosophers_annual
+Alison Stone,Lancaster,,book_prizes
+Graham Bex-Priestley,Leeds,,sanders_prizes
+J. Robert G. Williams,Leeds,,sanders_prizes
+Caspar Jacobs,Leiden,,philosophers_annual
+Joshua Mendelsohn,Loyola Chicago,,philosophers_annual
+Agustín Rayo,MIT,,philosophers_annual
+Bradford Skow,MIT,,sanders_prizes
+Brian Hedden,MIT,,cyclers
+Kevin Dorst,MIT,,philosophers_annual
+Roger White,MIT,,citations; philosophers_annual
+Sally Haslanger,MIT,,book_prizes; philosophers_annual
+Sam Berstler,MIT,,philosophers_annual
+Mark Alfano,Macquarie University,,philosophers_annual
+Alexander Williams,Maryland,,philosophers_annual
+Fabrizio Cariani,Maryland,,philosophers_annual
+Hallie Liberto,Maryland,,book_prizes
+Harjit Singh Bhogal,Maryland,,sanders_prizes
+John Horty,Maryland,,philosophers_annual
+Paolo Santorio,Maryland,,cyclers
+Chris Howard,McGill,,sanders_prizes
+Kyle Blumberg,Melbourne,,philosophers_annual
+Elizabeth Anderson,Michigan,,book_prizes; citations
+Gordon Belot,Michigan,,book_prizes
+Kristie Dotson,Michigan,,citations
+Laura Ruetsche,Michigan,,book_prizes
+Maegan Fairchild,Michigan,,philosophers_annual
+Renée Jorgensen,Michigan,,philosophers_annual
+Sarah Buss,Michigan,,philosophers_annual
+Sarah Moss,Michigan,,book_prizes; philosophers_annual; sanders_prizes
+John Grey,Michigan State,,sanders_prizes
+Francesco Guala,Milan,,book_prizes
+Jonathan Simon,Montréal,,sanders_prizes
+Cian Dorr,NYU,,philosophers_annual
+Daniel Viehoff,NYU,,sanders_prizes
+David Chalmers,NYU,,citations
+Harvey Lederman,NYU,,sanders_prizes
+Jane Friedman,NYU,,philosophers_annual
+Jessica Moss,NYU,,philosophers_annual
+Kit Fine,NYU,,citations; philosophers_annual
+Marko Malink,NYU,,philosophers_annual
+Matthew Mandelkern,NYU,,cyclers; philosophers_annual
+Ned Block,NYU,,citations; philosophers_annual
+Paul Boghossian,NYU,,citations
+Robert Hopkins,NYU,,cyclers
+Claire Kirwin,Northwestern,,sanders_prizes
+Jennifer Lackey,Northwestern,,citations
+Mark Alznauer,Northwestern,,philosophers_annual
+Rachel Zuckert,Northwestern,,book_prizes
+Brian Cutter,Notre Dame,,sanders_prizes
+Jason Turner,Notre Dame,,philosophers_annual; sanders_prizes
+Jc Beall,Notre Dame,,philosophers_annual
+Kris McDaniel,Notre Dame,,book_prizes
+Louis deRosset,Notre Dame,,philosophers_annual; sanders_prizes
+Robert Audi,Notre Dame,,cyclers
+Samuel Newlands,Notre Dame,,philosophers_annual
+Stephen Ogden,Notre Dame,,book_prizes
+Zach Barnett,Notre Dame,,philosophers_annual
+Neil Sinclair,Nottingham,,sanders_prizes
+Declan Smithies,Ohio State,,book_prizes
+Tristram McPherson,Ohio State,,sanders_prizes
+Øystein Linnebo,Oslo,,philosophers_annual
+Amia Srinivasan,Oxford,,philosophers_annual
+David Enoch,Oxford,,cyclers; philosophers_annual
+Louise Hanson,Oxford,,philosophers_annual
+Nicholas Jones,Oxford,,sanders_prizes
+Rachel Fraser,Oxford,,sanders_prizes
+Richard Pettigrew,Oxford,,philosophers_annual
+Simon Shogry,Oxford,,philosophers_annual
+Thomas Sinclair,Oxford,,sanders_prizes
+Igor Douven,Paris 1,,cyclers
+Daniel Wodak,Penn,,philosophers_annual; sanders_prizes
+Errol Lord,Penn,,sanders_prizes
+Jennifer Morton,Penn,,philosophers_annual
+David Wallace,Pittsburgh,,book_prizes
+Jacob Rosen,Pittsburgh,,philosophers_annual
+John D. Norton,Pittsburgh (HPS),,book_prizes
+Adam Elga,Princeton,,citations; philosophers_annual
+Andrew Chignell,Princeton,,philosophers_annual
+David Builes,Princeton,,sanders_prizes
+Jacob Nebel,Princeton,,cyclers; philosophers_annual; sanders_prizes
+Lara Buchak,Princeton,,philosophers_annual
+Mark Johnston,Princeton,,cyclers
+Una Stojnić,Princeton,,book_prizes; philosophers_annual
+Henk W. de Regt,Radboud,,book_prizes
+Alexander Skiles,Rutgers,,citations
+Andy Egan,Rutgers,,citations
+Jake Quilty-Dunn,Rutgers,,philosophers_annual
+Jonathan Schaffer,Rutgers,,citations; cyclers; philosophers_annual
+Karen Bennett,Rutgers,,citations
+Marc Lange,Rutgers,,philosophers_annual
+Paul Pietroski,Rutgers,,philosophers_annual
+Susanna Schellenberg,Rutgers,,book_prizes
+Ted Sider,Rutgers,,cyclers
+Jonathan Jacobs,Saint Louis,,sanders_prizes
+Han Sungil,Seoul National,,sanders_prizes
+T. Ryan Byerly,Sheffield,,sanders_prizes
+Fiona Woollard,Southampton,,philosophers_annual
+Aaron Cotnoir,St Andrews,,sanders_prizes
+Greg Restall,St Andrews,,philosophers_annual
+Justin D’Ambrosio,St Andrews,,cyclers
+Mara van der Lugt,St Andrews,,book_prizes
+Theron Pummer,St Andrews,,philosophers_annual
+Nadeem Hussain,Stanford,,philosophers_annual
+Helen Frowe,Stockholm,,sanders_prizes
+Peter Godfrey-Smith,Sydney (HPS),,book_prizes
+Erica Shumener,Syracuse,,sanders_prizes
+Janice Dowell,Syracuse,,sanders_prizes
+Sabina Leonelli,TU Munich,,book_prizes
+Christopher Menzel,Texas A&M,,philosophers_annual
+Jordan Lavender,Texas A&M,,sanders_prizes
+Andrew Y. Lee,Toronto,,sanders_prizes
+Arthur Ripstein,Toronto,,book_prizes
+Cheryl Misak,Toronto,,philosophers_annual
+David Barnett,Toronto,,sanders_prizes
+Donald Ainslie,Toronto,,book_prizes
+Gwen Bradford,Toronto,,book_prizes
+James Allen,Toronto,,philosophers_annual
+Jason Stanley,Toronto,,book_prizes; citations
+Jennifer Nagel,Toronto,,philosophers_annual
+Jessica Wilson,Toronto,,citations
+Jon McGinnis,Toronto,,philosophers_annual
+Michael Caie,Toronto,,philosophers_annual
+Owen Ware,Toronto,,philosophers_annual
+Stephen Menn,Toronto,,philosophers_annual
+Dilip Ninan,Tufts,,philosophers_annual
+Cody Gilmore,UC Davis,,sanders_prizes
+Cailin O'Connor,UC Irvine,,philosophers_annual
+Duncan Pritchard,UC Irvine,,citations
+Jeffrey Barrett,UC Irvine,,philosophers_annual
+Kenny Easwaran,UC Irvine,,philosophers_annual
+Eric Schwitzgebel,UC Riverside,,citations
+John Martin Fischer,UC Riverside,,cyclers
+Clinton Tolley,UC San Diego,,philosophers_annual
+Craig Callender,UC San Diego,,book_prizes
+Dana Kay Nelkin,UC San Diego,,book_prizes
+Eddy Keming Chen,UC San Diego,,philosophers_annual
+Jonathan Cohen,UC San Diego,,book_prizes
+Manuel Vargas,UC San Diego,,book_prizes
+Saba Bazargan,UC San Diego,,philosophers_annual
+Daniel Z. Korman,UC Santa Barbara,,sanders_prizes
+Thomas Holden,UC Santa Barbara,,book_prizes
+Colin Chamberlain,UCL,,philosophers_annual
+Fiona Leigh,UCL,,philosophers_annual
+Karolina Hübner,UCLA,,philosophers_annual
+Paul C. Taylor,UCLA,,book_prizes
+Vida Yao,UCLA,,philosophers_annual
+Julian J. Schlöder,UConn,,sanders_prizes
+Samuel Fleischacker,UIC,,book_prizes
+Guillermo Del Pinal,UMass Amherst,,philosophers_annual
+Julia Jorati,UMass Amherst,,book_prizes; sanders_prizes
+Maya Eddon,UMass Amherst,,sanders_prizes
+Sophie Horowitz,UMass Amherst,,citations; sanders_prizes
+Alessandro Torza,UNAM,,sanders_prizes
+Luc Bovens,UNC Chapel Hill,,philosophers_annual
+Matthew Kotzen,UNC Chapel Hill,,philosophers_annual
+Rosalind Chaplin,UNC Chapel Hill,,philosophers_annual
+Thomas Hofweber,UNC Chapel Hill,,philosophers_annual; sanders_prizes
+Andrew Bacon,USC,,philosophers_annual; sanders_prizes
+J. Dmitri Gallow,USC,,cyclers; philosophers_annual
+Jacob Ross,USC,,citations; philosophers_annual
+Jeffrey Sanford Russell,USC,,cyclers; philosophers_annual; sanders_prizes
+John Hawthorne,USC,,citations; cyclers; philosophers_annual
+Mark Schroeder,USC,,citations; philosophers_annual
+Anat Schechtman,UT Austin,,philosophers_annual
+John Bengson,UT Austin,,philosophers_annual; sanders_prizes
+Jon Litland,UT Austin,,sanders_prizes
+Kathleen Higgins,UT Austin,,book_prizes
+Michael Tye,UT Austin,,cyclers
+Miriam Schoenfield,UT Austin,,citations; cyclers; sanders_prizes
+Nils Franzén,Umeå,,sanders_prizes
+Conor Mayo-Wilson,University of Washington,,philosophers_annual
+C. Thi Nguyen,Utah,,book_prizes; philosophers_annual; sanders_prizes
+Catarina Dutilh Novaes,VU Amsterdam,,book_prizes
+Karen Ng,Vanderbilt,,book_prizes
+Simon Keller,Victoria (Wellington),,book_prizes
+Paulina Sliwa,Vienna,,philosophers_annual; sanders_prizes
+Elizabeth Barnes,Virginia,,philosophers_annual; sanders_prizes
+Ross P. Cameron,Virginia,,sanders_prizes
+Trenton Merricks,Virginia,,cyclers
+Anya Plutynski,Washington University in St. Louis,,book_prizes
+Casey O’Callaghan,Washington University in St. Louis,,book_prizes
+Matthew McGrath,Washington University in St. Louis,,sanders_prizes
+Ron Mallon,Washington University in St. Louis,,book_prizes
+Wayne Myrvold,Western,,philosophers_annual
+Alexander Meehan,Wisconsin–Madison,,philosophers_annual
+Alexander Roberts,Wisconsin–Madison,,sanders_prizes
+Elizabeth Brake,Wisconsin–Madison,,book_prizes
+James Messina,Wisconsin–Madison,,philosophers_annual
+Lawrence Shapiro,Wisconsin–Madison,,book_prizes
+Michael Titelbaum,Wisconsin–Madison,,book_prizes; philosophers_annual; sanders_prizes
+Matthew Lutz,Wuhan,,sanders_prizes
+Daniel Greco,Yale,,cyclers
+Joshua Knobe,Yale,,citations; philosophers_annual
+L. A. Paul,Yale,,book_prizes
+Tamar Gendler,Yale,,citations; philosophers_annual
+Matthew Leisinger,York (Canada),,sanders_prizes
+Adam Kern,,University of San Diego (no PhD program),sanders_prizes
+Adrienne Martin,,Claremont McKenna (no PhD program),book_prizes
+Alex Zakaras,,"Political Science, University of Vermont",sanders_prizes
+Allen Carlson,,Emeritus,book_prizes
+Amie Thomasson,,Dartmouth (no PhD program),book_prizes
+Brad Saad,,"Research post, not a faculty appointment",sanders_prizes
+Brian Epstein,,Tufts (no PhD program),book_prizes
+Cara Nine,,"UNC Chapel Hill, Political Science",book_prizes
+Carla Merino-Rajme,,University of Delaware (no PhD program),sanders_prizes
+Christy Mag Uidhir,,"Resigned from Houston, 2026",book_prizes
+Daniel Hausman,,Emeritus,book_prizes
+Daniel Smyth,,Wesleyan (no PhD program),book_prizes
+David Livingstone Smith,,University of New England (no PhD program),book_prizes
+David Malament,,Emeritus,book_prizes
+David Plunkett,,Dartmouth (no PhD program),citations
+Dennis Whitcomb,,Western Washington University (no PhD program),sanders_prizes
+Diana Raffman,,Emerita,book_prizes
+Douglas Edwards,,Utica (no PhD program),book_prizes
+Dustin Locke,,Claremont McKenna College (no PhD program),sanders_prizes
+Elliott Sober,,Emeritus,book_prizes; philosophers_annual
+Fabian Wendt,,"Smith Institute, Chapman University (not a philosophy department)",sanders_prizes
+Frederick C. Beiser,,Emeritus,book_prizes
+Gabriel Watts,,Current post not found,sanders_prizes
+Glenn Parsons,,Toronto Metropolitan (no PhD program),book_prizes
+Graeme A. Forbes,,No current academic post found; left Kent in 2022,sanders_prizes
+Gregg D. Caruso,,SUNY Corning (no PhD program),book_prizes
+Hanneke Grootenboer,,"Oxford, History of Art",book_prizes
+James Woodward,,Emeritus,citations
+Jan A. Aertsen,,Died 2016,book_prizes
+John Keller,,Niagara University (no PhD program),sanders_prizes
+Josef Stern,,Emeritus,book_prizes
+Joshua Alexander,,Siena College (no PhD program),citations
+Joshua DiPaolo,,Cal State Fullerton (no PhD program),sanders_prizes
+Joshua Spencer,,UW–Milwaukee (no PhD program),sanders_prizes
+Keith Hyams,,"Politics and International Studies, University of Warwick",sanders_prizes
+Kenneth L. Pearce,,James Madison University (no PhD program),sanders_prizes
+Kevin Vallier,,University of Toledo (no PhD program),sanders_prizes
+Mathieu Rees,,Current post not found,sanders_prizes
+Meghan Page,,Loyola University Maryland (no PhD program),sanders_prizes
+Melissa Lane,,Princeton Politics; associated faculty in Philosophy,book_prizes
+Michael Fara,,No current academic post found,citations
+Michael Moriarty,,Emeritus in French studies,book_prizes
+Michael Newall,,"Kent, History of Art",book_prizes
+Michele Odisseas Impagnatiello,,Current post not found,sanders_prizes
+Nicholas Shea,,"Institute of Philosophy, London (no philosophy PhD program)",book_prizes
+Nick Kroll,,Franklin & Marshall College (no PhD program),sanders_prizes
+Paul Audi,,Union College (no PhD program),citations
+Paul Guyer,,Emeritus,book_prizes
+Paul Russell,,Emeritus,book_prizes
+Peter Kivy,,Died 2017,book_prizes
+Peter Lamarque,,Emeritus,book_prizes
+Peter R. Anstey,,"Australian Catholic, Western Civilisation Program",book_prizes
+Philip Swenson,,William & Mary (no PhD program),sanders_prizes
+Richard Healey,,Emeritus,book_prizes
+Richard T. W. Arthur,,Emeritus,book_prizes
+Robert Sugden,,"East Anglia, Economics",book_prizes
+Ross D. Inman,,Southeastern Baptist Theological Seminary (no PhD program),sanders_prizes
+Sanford Shieh,,Wesleyan (no PhD program),book_prizes
+Sara Protasi,,Puget Sound (no PhD program),book_prizes
+Scott Dixon,,Lawrence University (no PhD program),sanders_prizes
+Stacey Swain,,No current academic post found,citations
+Stephen Stich,,Emeritus,book_prizes
+Ted Poston,,University of South Alabama (no PhD program),sanders_prizes
+Terence Cuneo,,Vermont (no PhD program),book_prizes
+Terence Irwin,,Emeritus,book_prizes
+Theodore Gracyk,,Minnesota State Moorhead (no PhD program),book_prizes
+Thomas Pradeu,,"CNRS immunology lab, University of Bordeaux (no philosophy PhD program)",book_prizes
+Troy Cross,,Reed College (no PhD program),sanders_prizes
+Whitney Davis,,"Berkeley, History of Art",book_prizes
+Wolfgang Spohn,,Emeritus,book_prizes
+Yuriko Saito,,Rhode Island School of Design,book_prizes

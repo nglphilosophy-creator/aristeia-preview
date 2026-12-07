@@ -1,0 +1,54 @@
+rank,department,mean
+1,NYU,4.8
+2,Oxford,4.6
+3,Rutgers,4.5
+4,Princeton,4.4
+5,Michigan,4.2
+5,Yale,4.2
+7,Berkeley,4.1
+7,USC,4.1
+7,Toronto,4.1
+10,Pittsburgh,4.0
+10,UT Austin,4.0
+12,Harvard,3.9
+12,MIT,3.9
+12,UCLA,3.9
+15,UNC Chapel Hill,3.8
+16,Cambridge,3.7
+16,Stanford,3.7
+16,Notre Dame,3.7
+19,ANU,3.6
+19,CUNY Graduate Center,3.6
+19,Cornell,3.6
+19,Johns Hopkins,3.6
+19,UC San Diego,3.6
+19,Chicago,3.6
+25,Columbia,3.5
+25,UC Irvine,3.5
+25,Edinburgh,3.5
+28,Brown,3.4
+28,St Andrews,3.4
+30,UCL,3.2
+30,Sydney,3.2
+30,Wisconsin–Madison,3.2
+33,King's College London,3.1
+33,Ohio State,3.1
+33,Leeds,3.1
+33,Penn,3.1
+37,LSE,3.0
+37,Arizona,3.0
+37,Bristol,3.0
+37,British Columbia,3.0
+37,UC Riverside,3.0
+37,Colorado Boulder,3.0
+37,UMass Amherst,3.0
+37,Washington University in St. Louis,3.0
+45,Duke,2.9
+45,Maryland,2.9
+45,Virginia,2.9
+45,Warwick,2.9
+49,Carnegie Mellon,2.8
+49,Georgetown,2.8
+49,Northwestern,2.8
+49,UConn,2.8
+49,Glasgow,2.8
