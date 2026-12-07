@@ -1905,7 +1905,7 @@
         <header>
             <h1>Compared with the Gourmet Report</h1>
             <div class="description">
-                <p>The <a class="journal-link" href="https://philosophicalgourmet.com/overall-rankings/"><em>Philosophical Gourmet Report</em></a> is the best-known ranking of PhD programs in philosophy. This page sets the site’s combined picture beside the overall rankings in the Gourmet’s 2024–25 edition.</p>
+                <p>The <a class="journal-link" href="https://philosophicalgourmet.com/overall-rankings/"><em>Philosophical Gourmet Report</em></a> is the best-known ranking of PhD programs in philosophy. This page sets the site’s combined picture beside the Gourmet’s 2024–25 ranking of the top 50 faculties in the English-speaking world.</p>
             </div>
         </header>
     </div>
@@ -1920,7 +1920,7 @@
         </div>
     </div>
     <table class="pa-table">
-        <thead><tr><th>Department</th><th class="pa-num">Gourmet Rank</th><th class="pa-num">Combined Range</th><th class="pa-num">Difference</th><th>Cycles · PA · Sanders · Books · Cited</th></tr></thead>
+        <thead><tr><th>Department</th><th class="pa-num">Gourmet Rank, English-Speaking World</th><th class="pa-num">Combined Range</th><th class="pa-num">Difference</th><th>Cycles · PA · Sanders · Books · Cited</th></tr></thead>
         <tbody id="g-gaps"></tbody>
     </table>
 
@@ -1931,14 +1931,14 @@
         </div>
     </div>
     <table class="pa-table">
-        <thead><tr><th class="pa-num">Gourmet Rank</th><th>Department</th><th class="pa-num">Gourmet Mean</th><th class="pa-num">Combined Range</th><th class="pa-num">Median</th><th class="pa-num">Difference</th></tr></thead>
+        <thead><tr><th class="pa-num">Gourmet Rank, English-Speaking World</th><th>Department</th><th class="pa-num">Gourmet Mean</th><th class="pa-num">Combined Range</th><th class="pa-num">Median</th><th class="pa-num">Difference</th></tr></thead>
         <tbody id="g-tbody"></tbody>
     </table>
 
     <section class="criteria-section">
         <h2>Notes</h2>
         <ul style="margin: 0; padding-left: 1.2rem;">
-            <li><strong>Source:</strong> <a class="journal-link" href="https://philosophicalgourmet.com/overall-rankings/">Gourmet Report overall rankings</a>, 2024–25 edition, top 50 faculties in the English-speaking world, with ties as published.</li>
+            <li><strong>Source:</strong> <a class="journal-link" href="https://philosophicalgourmet.com/overall-rankings/">Gourmet Report overall rankings</a>, 2024–25 edition, top 50 faculties in the English-speaking world, with ties as published. The Gourmet also publishes a table for the United States alone. Because that table leaves out programs in the UK, Canada, and Australasia, US departments place higher there than they do here. This page uses the English-speaking-world table, since the site credits departments in all of those countries.</li>
             <li><strong>Combined ranges:</strong> A department’s best and worst positions across the weightings described on the overview page, among all departments with credit from at least one source. A dash means that the department has no credit from any of the site’s sources.</li>
             <li><strong>Difference:</strong> The Gourmet rank minus the department’s median combined position. A positive number means that the department places higher on this site.</li>
             <li><strong>Matching:</strong> Programs are matched by university. The Gourmet’s St Andrews entry is the joint St Andrews/Stirling program, and its Pittsburgh entry includes History and Philosophy of Science.</li>
@@ -2963,7 +2963,7 @@
             <td class="pa-num rb-range">${rangeStr(c.row)}</td><td class="pa-num">${c.ours ?? "—"}</td>
             <td class="pa-num">${diffCell(c.diff)}</td></tr>`).join("");
         document.getElementById("g-meta").textContent =
-            `${cmp.length} programs in the Gourmet’s 2024–25 top 50 · combined ranges across ${ROBUST_WEIGHTINGS.length} weightings, out of ${rows.length} departments`;
+            `${cmp.length} programs in the Gourmet’s 2024–25 top 50 for the English-speaking world · combined ranges across ${ROBUST_WEIGHTINGS.length} weightings, out of ${rows.length} departments`;
     })();
 
     // =========================================================================
