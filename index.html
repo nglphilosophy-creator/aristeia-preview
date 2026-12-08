@@ -638,6 +638,12 @@
         .rb-band td { background: var(--light-bg, #f7fafc); font-weight: 800; color: var(--accent); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.04em; padding-top: 1.4rem; }
     .rb-band td span { color: #718096; font-weight: 600; text-transform: none; letter-spacing: 0; }
     .rb-range { white-space: nowrap; }
+    .rb-drawer { font-size: 0.9rem; line-height: 1.55; white-space: normal; }
+    .rb-drawer p { margin: 0 0 0.6rem; }
+    .rb-drawer ul { margin: 0; padding-left: 1.1rem; }
+    .rb-drawer li { margin: 0.2rem 0; }
+    .rb-none { color: #a0aec0; }
+    @media (max-width: 760px) { .rb-drawer { position: sticky; left: 0; max-width: calc(100vw - 4rem); } }
     @media (max-width: 760px) {
         .agg-controls { display: grid; grid-template-columns: 1fr; gap: 0.6rem; }
         .agg-controls .agg-control { display: grid; grid-template-columns: 6.5rem 1fr 1.5rem; align-items: center; gap: 0.6rem; margin: 0; }
@@ -2743,9 +2749,9 @@
         const seen = Object.fromEntries(AGG_DEPTS.map(d => [d, []]));
         ROBUST_WEIGHTINGS.forEach(w => aggCompute(w).forEach(r => seen[r.dept].push(r.rank)));
         return AGG_DEPTS.map(dept => {
-            const a = seen[dept].sort((x, y) => x - y), raw = {};
+            const byW = seen[dept].slice(), a = seen[dept].sort((x, y) => x - y), raw = {};
             Object.keys(AGG_SOURCES).forEach(k => { raw[k] = AGG_SOURCES[k].totals[dept] || 0; });
-            return { dept, raw, best: a[0], worst: a[a.length - 1], median: a[Math.floor((a.length - 1) / 2)] };
+            return { dept, raw, byW, best: a[0], worst: a[a.length - 1], median: a[Math.floor((a.length - 1) / 2)] };
         }).sort((x, y) => (x.median - y.median) || (x.best - y.best) || (x.worst - y.worst) || x.dept.localeCompare(y.dept));
     })();
     const rangeStr = r => r ? (r.best === r.worst ? `${r.best}` : `${r.best}–${r.worst}`) : "—";
@@ -2760,6 +2766,53 @@
         return v ? `<span class="agg-sub">${fmt ? fmt(v) : v}</span>` : `<span class="agg-zero">0</span>`;
     }
 
+    // ---- Front-page drawers: who earns each source's credit, and what moves the range.
+    const RB_LINK = { cycle: "cycle", pa: "phil-annual", sanders: "sanders", books: "books", cites: "cites" };
+    const ordN = n => { const s = ["th", "st", "nd", "rd"], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); };
+    const RB_PROSE = { cycle: "the Cycle", pa: "<em>The Philosopher’s Annual</em>", sanders: "the Sanders prizes", books: "the book prizes", cites: "citations" };
+    function rbPeople(dept) {
+        const list = (pairs, unit, fmt) => pairs.sort((a, b) => (b[1] - a[1]) || getSurname(a[0]).localeCompare(getSurname(b[0])))
+            .map(([n, v]) => `${getSurname(n)} (${fmt ? fmt(v) : v} ${v === 1 || v === 0.5 ? unit : unit + "s"})`).join(", ");
+        const out = {};
+        out.cycle = list(CY_CYCLERS.filter(c => c.d === dept).map(c => [c.p, c.cycles.length]), "cycle");
+        out.pa = list(AUTHORS_DATA.filter(a => a.c && a.d === dept).map(a => [a.p, a.s]), "selection");
+        const sp = SP_DEPARTMENTS.find(d => d.dept === dept);
+        out.sanders = sp ? list(sp.faculty.map(f => [f.p, f.pts]), "pt", spFmt) : "";
+        const bk = {};
+        BOOK_PRIZES.filter(e => e[5] === dept).forEach(e => { bk[e[2]] = (bk[e[2]] || 0) + (e[3] === "W" ? 1 : 0.5); });
+        out.books = list(Object.entries(bk), "pt", spFmt);
+        const ct = {};
+        CITE_ARTICLES.filter(a => a.y >= CITE_FROM).forEach(a => a.a.forEach(([n, d]) => { if (d === dept) ct[n] = (ct[n] || 0) + 1; }));
+        out.cites = list(Object.entries(ct), "article");
+        return out;
+    }
+    function rbRangeText(r) {
+        if (r.best === r.worst) return `${r.dept} places ${ordN(r.best)} under every weighting.`;
+        const keys = Object.keys(AGG_SOURCES), mean = a => a.reduce((t, x) => t + x, 0) / a.length;
+        const eff = keys.map(k => {
+            const hi = [], lo = [];
+            ROBUST_WEIGHTINGS.forEach((w, i) => { if (w[k] === 2) hi.push(r.byW[i]); else if (w[k] === 0.5) lo.push(r.byW[i]); });
+            return { k, d: hi.length && lo.length ? mean(lo) - mean(hi) : 0 };
+        });
+        const upK = eff.filter(e => e.d >= 1).sort((a, b) => b.d - a.d).slice(0, 2).map(e => e.k);
+        const downK = eff.filter(e => e.d <= -1).sort((a, b) => a.d - b.d).slice(0, 2).map(e => e.k);
+        const up = eff.filter(e => e.d >= 1).sort((a, b) => b.d - a.d).slice(0, 2).map(e => RB_PROSE[e.k]);
+        const down = eff.filter(e => e.d <= -1).sort((a, b) => a.d - b.d).slice(0, 2).map(e => RB_PROSE[e.k]);
+        const and = a => a.join(" and ");
+        let t = `Its position runs from ${ordN(r.best)} to ${ordN(r.worst)} across the weightings.`;
+        const verb = (a, keys) => (a.length > 1 || keys.some(k => k === "sanders" || k === "books" || k === "cites")) ? "count" : "counts";
+        if (up.length) t += ` It places higher when ${and(up)} ${verb(up, upK)} for more`;
+        if (down.length) t += `${up.length ? ", and lower" : " It places lower"} when ${and(down)} ${verb(down, downK)} for more`;
+        return t + (up.length || down.length ? "." : "");
+    }
+    function rbDrawer(r) {
+        const ppl = rbPeople(r.dept);
+        const rows = Object.keys(AGG_SOURCES).map(k => `
+            <li><a class="journal-link" href="#" onclick="showMainSection('${RB_LINK[k]}'); return false;">${AGG_SOURCES[k].label}</a>:
+            ${ppl[k] ? ppl[k] : '<span class="rb-none">no credit</span>'}</li>`).join("");
+        return `<div class="rb-drawer"><p>${rbRangeText(r)}</p><ul>${rows}</ul></div>`;
+    }
+
     (function robustRender() {
         const placed = new Set();
         const html = ROBUST_BANDS.map(b => {
@@ -2768,8 +2821,8 @@
             if (!rows.length) return "";
             const cls = b.more ? ' class="rb-more" hidden' : "";
             return `<tr class="rb-band${b.more ? " rb-more" : ""}"${b.more ? " hidden" : ""}><td colspan="7">${b.label} <span>(${rows.length})</span></td></tr>` + rows.map(r => `
-            <tr${cls}>
-                <td class="pa-dept">${r.dept}</td>
+            <tr${cls.replace('class="rb-more"', 'class="rb-more pa-data-row"') || ' class="pa-data-row"'} data-dept="${r.dept}">
+                <td class="pa-dept"><span class="pa-caret">▶</span> ${r.dept}</td>
                 <td class="pa-num rb-range">${rangeStr(r)}</td>
                 <td class="pa-num">${aggCell(r.raw.cycle)}</td>
                 <td class="pa-num">${aggCell(r.raw.pa)}</td>
@@ -2778,7 +2831,21 @@
                 <td class="pa-num">${aggCell(r.raw.cites)}</td>
             </tr>`).join("");
         }).join("");
-        document.getElementById("rb-tbody").innerHTML = html;
+        const rbBody = document.getElementById("rb-tbody");
+        rbBody.innerHTML = html;
+        rbBody.addEventListener("click", ev => {
+            if (ev.target.closest("a")) return;
+            const tr = ev.target.closest("tr.pa-data-row");
+            if (!tr) return;
+            const next = tr.nextElementSibling;
+            if (next && next.classList.contains("pa-drawer")) { next.remove(); tr.classList.remove("expanded"); return; }
+            const r = ROBUST.find(x => x.dept === tr.dataset.dept);
+            const d = document.createElement("tr");
+            d.className = "pa-drawer" + (tr.classList.contains("rb-more") ? " rb-more" : "");
+            d.innerHTML = `<td colspan="7">${rbDrawer(r)}</td>`;
+            tr.after(d);
+            tr.classList.add("expanded");
+        });
         const more = ROBUST_BANDS.filter(b => b.more).length ? document.querySelectorAll("#rb-tbody tr.rb-more:not(.rb-band)").length : 0;
         const btn = document.getElementById("rb-toggle");
         if (more) {
@@ -2792,7 +2859,7 @@
         } else btn.hidden = true;
         document.getElementById("rb-n").textContent = ROBUST_WEIGHTINGS.length;
         document.getElementById("rb-meta").textContent =
-            `${ROBUST_WEIGHTINGS.length} weightings · ${AGG_DEPTS.length} departments with credit from at least one source`;
+            `${ROBUST_WEIGHTINGS.length} weightings · ${AGG_DEPTS.length} departments with credit from at least one source · Click any department for details`;
     })();
 
     function aggRender() {
