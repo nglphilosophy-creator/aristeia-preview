@@ -2320,12 +2320,40 @@
         document.getElementById("b-stats").innerHTML = stats.map(([n, l]) =>
             `<div class="stat-card"><span class="stat-number">${n}</span><span class="stat-label">${l}</span></div>`).join("");
 
-        document.getElementById("b-tbody").innerHTML = rows.map(r => `
-            <tr><td class="pa-rank">${r.rank}</td><td>${r.dept}</td><td class="pa-num"><strong>${spFmt(r.pts)}</strong></td>
+        // Drawer: each credited recipient in the department, with their prize-winning books.
+        const bDrawer = dept => {
+            const people = {};
+            BOOK_PRIZES.filter(e => e[5] === dept).forEach(e => (people[e[2]] = people[e[2]] || []).push(e));
+            const cards = Object.entries(people).map(([name, list]) => {
+                const pts = list.reduce((t, e) => t + (e[3] === "W" ? 1 : 0.5), 0);
+                list.sort((a, b) => b[1] - a[1]);
+                return { name, pts, html: `
+                    <div class="pa-faculty-card">
+                        <div class="pa-faculty-top"><span>${name}</span><span class="pa-vol-tag">${spFmt(pts)} pt${pts <= 1 ? "" : "s"}</span></div>
+                        <ul class="sp-award-list">${list.map(e => `<li><em>${e[4]}</em>, ${short[e[0]]}, ${e[1]}${e[3] === "HM" ? ' <span class="sp-rec-tag">Honorable mention</span>' : ""}</li>`).join("")}</ul>
+                    </div>` };
+            }).sort((a, b) => b.pts - a.pts || getSurname(a.name).localeCompare(getSurname(b.name)));
+            return `<div class="pa-drawer-grid">${cards.map(c => c.html).join("")}</div>`;
+        };
+        const bOpen = new Set();
+        const bTbody = document.getElementById("b-tbody");
+        function bRows() {
+            bTbody.innerHTML = rows.map(r => `
+            <tr class="pa-data-row${bOpen.has(r.dept) ? " expanded" : ""}" data-dept="${r.dept}"><td class="pa-rank">${r.rank}</td><td class="pa-dept"><span class="pa-caret">▶</span> ${r.dept}</td><td class="pa-num"><strong>${spFmt(r.pts)}</strong></td>
             ${cols.map(c => `<td class="pa-num">${fmt((by[r.dept] || {})[c])}</td>`).join("")}
-            <td class="pa-num rb-range">${rangeStr(aggBy[r.dept])}</td></tr>`).join("");
+            <td class="pa-num rb-range">${rangeStr(aggBy[r.dept])}</td></tr>` +
+            (bOpen.has(r.dept) ? `<tr class="pa-drawer"><td colspan="${cols.length + 4}">${bDrawer(r.dept)}</td></tr>` : "")).join("");
+        }
+        bTbody.addEventListener("click", ev => {
+            const tr = ev.target.closest("tr.pa-data-row");
+            if (!tr) return;
+            const d = tr.dataset.dept;
+            bOpen.has(d) ? bOpen.delete(d) : bOpen.add(d);
+            bRows();
+        });
+        bRows();
         document.getElementById("b-meta").textContent =
-            `${rows.length} departments · 1 point per win, ½ per honorable mention · combined range across ${ROBUST_WEIGHTINGS.length} weightings, out of ${agg.length}`;
+            `${rows.length} departments · 1 point per win, ½ per honorable mention · combined range across ${ROBUST_WEIGHTINGS.length} weightings, out of ${agg.length} · Click any row to see the books`;
 
         let active = "all";
         function drawRecipients() {
@@ -2674,14 +2702,38 @@
         document.getElementById("c-stats").innerHTML = stats.map(([n, l]) =>
             `<div class="stat-card"><span class="stat-number">${n}</span><span class="stat-label">${l}</span></div>`).join("");
 
-        document.getElementById("c-tbody").innerHTML = rows.map(r => `
-            <tr><td class="pa-rank">${r.rank}</td><td>${r.dept}</td><td class="pa-num"><strong>${r.n}</strong></td>
-            <td class="pa-surnames">${tally(who[r.dept])}</td>
-            <td class="pa-num rb-range">${rangeStr(aggBy[r.dept])}</td></tr>`).join("");
-        document.getElementById("c-meta").textContent =
-            `${rows.length} departments · 1 point per article per author · combined range across ${ROBUST_WEIGHTINGS.length} weightings, out of ${agg.length}`;
-
         const span = l => l.length === 1 ? `${l[0]}` : (l[l.length - 1] - l[0] === l.length - 1 ? `${l[0]}–${l[l.length - 1]}` : l.join(", "));
+        // Drawer: each credited author in the department, with their articles on the lists.
+        const cDrawer = dept => {
+            const people = {};
+            counted.forEach(a => a.a.forEach(([n, d]) => { if (d === dept) (people[n] = people[n] || []).push(a); }));
+            const cards = Object.entries(people).map(([name, list]) => ({ name, n: list.length, html: `
+                <div class="pa-faculty-card">
+                    <div class="pa-faculty-top"><span>${name}</span><span class="pa-vol-tag">${list.length} article${list.length === 1 ? "" : "s"}</span></div>
+                    <ul class="sp-award-list">${list.slice().sort((a, b) => a.y - b.y).map(a => `<li><em>${a.t}</em> (${a.y}), on the ${span(a.l)} list${a.l.length === 1 ? "" : "s"}</li>`).join("")}</ul>
+                </div>` })).sort((a, b) => b.n - a.n || getSurname(a.name).localeCompare(getSurname(b.name)));
+            return `<div class="pa-drawer-grid">${cards.map(c => c.html).join("")}</div>`;
+        };
+        const cOpen = new Set();
+        const cTbody = document.getElementById("c-tbody");
+        function cRows() {
+            cTbody.innerHTML = rows.map(r => `
+            <tr class="pa-data-row${cOpen.has(r.dept) ? " expanded" : ""}" data-dept="${r.dept}"><td class="pa-rank">${r.rank}</td><td class="pa-dept"><span class="pa-caret">▶</span> ${r.dept}</td><td class="pa-num"><strong>${r.n}</strong></td>
+            <td class="pa-surnames">${tally(who[r.dept])}</td>
+            <td class="pa-num rb-range">${rangeStr(aggBy[r.dept])}</td></tr>` +
+            (cOpen.has(r.dept) ? `<tr class="pa-drawer"><td colspan="5">${cDrawer(r.dept)}</td></tr>` : "")).join("");
+        }
+        cTbody.addEventListener("click", ev => {
+            const tr = ev.target.closest("tr.pa-data-row");
+            if (!tr) return;
+            const d = tr.dataset.dept;
+            cOpen.has(d) ? cOpen.delete(d) : cOpen.add(d);
+            cRows();
+        });
+        cRows();
+        document.getElementById("c-meta").textContent =
+            `${rows.length} departments · 1 point per article per author · combined range across ${ROBUST_WEIGHTINGS.length} weightings, out of ${agg.length} · Click any row to see the articles`;
+
         let showOld = false;
         function draw() {
             const list = CITE_ARTICLES.filter(a => showOld || a.y >= CITE_FROM)
