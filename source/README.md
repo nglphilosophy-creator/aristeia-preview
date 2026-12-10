@@ -56,7 +56,7 @@ A person whose department is listed in `departments.csv` with `phd` set to `no` 
 1. **Check affiliations.** Open `review/affiliations.csv`, which lists everyone who earns credit along with their department. Look for moves, retirements, and deaths, and then make the changes in `people.csv`. This is the slowest step. It’s also easy to hand off: give the file to Claude and ask it to check each person’s current department page and list the changes.
 2. **Add the new year’s records.**
    - *Philosopher’s Annual*: add one row per selected article to `philosophers_annual.csv`, with the volume, the year of the literature, and the authors as printed, separated by commas. The page’s volume range and counts update on their own.
-   - *Sanders Prizes*: add one row per recognized essay, and one row per co-author.
+   - *Essay and Article Prizes* (`sanders_prizes.csv`): add one row per recognized essay or article, and one row per co-author. The prize column takes a Sanders area (such as Metaethics) or one of APA Article Prize, Berger Prize, Danto/ASA Prize, Stephen J. White Prize.
    - *Book prizes*: add one row per winner or honorable mention, and one row per co-author. Update `book_window_note` in `settings.json`, which explains missing years.
    - *Citations*: if Weatherson has published a new list, add the new year to `on_lists` for each article already in the file and add rows for articles new to the lists. Separate authors and list years with semicolons.
    - *The Cycle*: when someone completes a cycle, add their five papers to `cycle_papers.csv`. If they’re new, add a row to `cyclers.csv`, with `woman` set to `yes` where it applies.
