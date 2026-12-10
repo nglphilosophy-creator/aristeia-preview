@@ -661,7 +661,7 @@
     <button class="site-nav-btn active" id="nav-home" onclick="showMainSection('home')">Overview</button>
     <button class="site-nav-btn" id="nav-cycle" onclick="showMainSection('cycle')">The Cycle</button>
     <button class="site-nav-btn" id="nav-phil-annual" onclick="showMainSection('phil-annual')">Philosopher’s Annual</button>
-    <button class="site-nav-btn" id="nav-sanders" onclick="showMainSection('sanders')">Essay and Article Prizes</button>
+    <button class="site-nav-btn" id="nav-sanders" onclick="showMainSection('sanders')">Sanders Prizes</button>
     <button class="site-nav-btn" id="nav-books" onclick="showMainSection('books')">Book Prizes</button>
     <button class="site-nav-btn" id="nav-cites" onclick="showMainSection('cites')">Citations</button>
     </span>
@@ -683,7 +683,7 @@
         <header>
             <h1>Recognized Research in Philosophy</h1>
             <div class="description">
-                <p>Recognized Research in Philosophy (RRIP) is a guide to where recognized research is being done among PhD-granting philosophy departments. It tracks five public markers of standout published work, namely, complete cycles of articles in the five leading generalist journals, selections in <em>The Philosopher’s Annual</em>, essay and article prizes from the Marc Sanders Foundation and the APA, six major book prizes, and places on yearly lists of the most-cited recent articles. Each record credits a department by where its faculty work now, so credit moves with people when they change jobs. There’s no single right way to weigh these sources against one another, so rather than settle on one, the site reports what holds across many reasonable weightings. For a sense of scale, there are roughly {{field_size}} philosophy PhD programs in the English-speaking world. The <a class="journal-link" href="{{apda_url}}">most recent update</a> from the Academic Placement Data and Analysis project, which aims to cover every primarily English-language program, includes {{apda_programs}} of them. A department in the top 25 under every weighting is therefore in roughly the top {{top25_share}} of the field.</p>
+                <p>Recognized Research in Philosophy (RRIP) is a guide to where recognized research is being done among PhD-granting philosophy departments. It tracks five public markers of standout published work, namely, complete cycles of articles in the five leading generalist journals, selections in <em>The Philosopher’s Annual</em>, Marc Sanders Foundation essay prizes, six major book prizes, and places on yearly lists of the most-cited recent articles. Each record credits a department by where its faculty work now, so credit moves with people when they change jobs. There’s no single right way to weigh these sources against one another, so rather than settle on one, the site reports what holds across many reasonable weightings. For a sense of scale, there are roughly {{field_size}} philosophy PhD programs in the English-speaking world. The <a class="journal-link" href="{{apda_url}}">most recent update</a> from the Academic Placement Data and Analysis project, which aims to cover every primarily English-language program, includes {{apda_programs}} of them. A department in the top 25 under every weighting is therefore in roughly the top {{top25_share}} of the field.</p>
             </div>
         </header>
     </div>
@@ -705,7 +705,7 @@
                 <th class="pa-num">Range</th>
                 <th class="pa-num">Cycles</th>
                 <th class="pa-num">PA Credits</th>
-                <th class="pa-num">Essay Pts</th>
+                <th class="pa-num">Sanders Pts</th>
                 <th class="pa-num">Book Pts</th>
                 <th class="pa-num">Cited Articles</th>
             </tr>
@@ -725,7 +725,7 @@
         <span style="font-weight:800; color:var(--accent);">Weights</span>
         <label class="agg-control">Cycle <input type="range" min="0" max="3" step="0.5" value="1" data-agg-weight="cycle"><output id="agg-w-cycle">1</output></label>
         <label class="agg-control">Phil. Annual <input type="range" min="0" max="3" step="0.5" value="1" data-agg-weight="pa"><output id="agg-w-pa">1</output></label>
-        <label class="agg-control">Essays <input type="range" min="0" max="3" step="0.5" value="1" data-agg-weight="sanders"><output id="agg-w-sanders">1</output></label>
+        <label class="agg-control">Sanders <input type="range" min="0" max="3" step="0.5" value="1" data-agg-weight="sanders"><output id="agg-w-sanders">1</output></label>
         <label class="agg-control">Books <input type="range" min="0" max="3" step="0.5" value="1" data-agg-weight="books"><output id="agg-w-books">1</output></label>
         <label class="agg-control">Citations <input type="range" min="0" max="3" step="0.5" value="1" data-agg-weight="cites"><output id="agg-w-cites">1</output></label>
         <button class="pa-btn" id="agg-reset">Clear</button>
@@ -740,7 +740,7 @@
                 <th class="agg-bar-cell"></th>
                 <th class="pa-num">Cycles</th>
                 <th class="pa-num">PA Credits</th>
-                <th class="pa-num">Essay Pts</th>
+                <th class="pa-num">Sanders Pts</th>
                 <th class="pa-num">Book Pts</th>
                 <th class="pa-num">Cited Articles</th>
             </tr>
@@ -783,7 +783,7 @@
                 <a class="journal-link" href="https://www.journalofphilosophy.org">The Journal of Philosophy</a>, informally and semi-formally recognized as academic philosophy's <a class="journal-link" href="https://leiterreports.com/2022/08/23/best-general-journals-of-philosophy-2022-via-the-condorcet-method-and-via-an-average-of-both-methods/">"Top 5"</a> generalist journals.
             </p>
             <p>Think of a philosopher publishing for the cycle like a baseball player “hitting for the cycle”, or hitting a single, double, triple, and home run in one game. Hitting for the cycle isn’t the best thing a player can do for their team (Cf. hitting four home runs), but it’s impressive in its own way.</p>
-            <p>This page displays philosophers' cycles and a tally of philosophy departments in terms of them. See also <a class="journal-link" href="#phil-annual" onclick="showMainSection('phil-annual'); return false;">Philosopher’s Annual</a> and <a class="journal-link" href="#sanders" onclick="showMainSection('sanders'); return false;">Essay and Article Prizes</a>.</p>
+            <p>This page displays philosophers' cycles and a tally of philosophy departments in terms of them. See also <a class="journal-link" href="#phil-annual" onclick="showMainSection('phil-annual'); return false;">Philosopher’s Annual</a> and <a class="journal-link" href="#sanders" onclick="showMainSection('sanders'); return false;">Sanders Prizes</a>.</p>
         </div>
     </header>
 </div>
@@ -1018,26 +1018,26 @@
 
     <div class="top-section" style="margin-bottom: 2.5rem;">
         <header>
-            <h1>Essay and Article Prizes</h1>
+            <h1>Sanders Prizes</h1>
             <div class="description">
-                <p>This page counts prizes awarded to single pieces of writing. The <a class="journal-link" href="https://marcsandersfoundation.org/sanders-prizes/">Marc Sanders Foundation</a> awards essay prizes in seven areas of philosophy, namely, metaethics, epistemology, metaphysics, philosophy of mind, philosophy of religion, political philosophy, and early modern philosophy. The <a class="journal-link" href="https://www.apaonline.org/page/prizes">American Philosophical Association</a> awards four prizes for published articles, namely, the Article Prize for younger scholars, the Fred Berger Memorial Prize in philosophy of law, the Arthur Danto/American Society for Aesthetics Prize, and the Stephen J. White Prize. The page tallies, for each philosophy department, the prize points that its current faculty hold, counting from the first Sanders Metaphysics Prize in {{sp_first}} through the awards announced in {{sp_last}}.</p>
+                <p>The <a class="journal-link" href="https://marcsandersfoundation.org/sanders-prizes/">Marc Sanders Foundation</a> awards essay prizes in seven areas of philosophy, namely, metaethics, epistemology, metaphysics, philosophy of mind, philosophy of religion, political philosophy, and early modern philosophy. This page tallies, for each philosophy department, the Sanders Prize points that its current faculty hold, counting from the first Metaphysics Prize in {{sp_first}} through the awards announced in {{sp_last}}.</p>
             </div>
         </header>
 
         <section class="criteria-section" style="margin-bottom: 2rem;">
             <h2>Counting Rules</h2>
             <ul style="margin: 0; padding-left: 1.2rem;">
-                <li><strong>Window:</strong> Every winner, runner-up, and honorable mention listed on the foundation’s seven prize pages, {{sp_first}}–{{sp_last}}. The APA prizes count from 2007, or from the first award where that came later.</li>
-                <li><strong>Points:</strong> 1 point per winning essay or article and ½ point per runner-up or honorable mention. Each co-author of a recognized piece earns the same points as a sole author would.</li>
+                <li><strong>Window:</strong> Every winner, runner-up, and honorable mention listed on the foundation’s seven prize pages, {{sp_first}}–{{sp_last}}.</li>
+                <li><strong>Points:</strong> 1 point per winning essay and ½ point per runner-up or honorable mention. Each co-author of a recognized essay earns the same points as a sole author would.</li>
                 <li><strong>Active Faculty:</strong> Points count toward a department only when the recipient currently holds a full-time faculty post in a philosophy department. Recipients who are postdocs, who sit in other departments, or whose current post couldn’t be confirmed are listed but credited to no department.</li>
                 <li><strong>Joint Appointments:</strong> A joint appointment in philosophy, or a formal membership in a university’s philosophy faculty, counts even when the recipient’s primary post lies elsewhere. Courtesy, affiliate, and visiting listings do not count.</li>
                 <li><strong>Programs:</strong> PhD-granting philosophy departments only. Faculty at departments without a philosophy PhD are listed but credited to no department.</li>
-                <li><strong>Exclusions:</strong> The APA Graduate Student Prizes, which the foundation funds but the APA administers. The APA’s Essay Prize in Latin American Thought goes to unpublished work, the Lebowitz Prize honors a pair of philosophers rather than an article, and the Routledge, Taylor &amp; Francis Prize is open only to adjunct and other limited-term faculty, so none of the three is counted. The Gittler Award is counted on the Book Prizes page.</li>
+                <li><strong>Exclusions:</strong> The APA Graduate Student Prizes, which the foundation funds but the APA administers.</li>
             </ul>
         </section>
     </div>
 
-    <div class="sp-subnav" role="tablist" aria-label="Prize views">
+    <div class="sp-subnav" role="tablist" aria-label="Sanders Prize views">
         <button class="sp-tab active" data-sp-view="sp-top">Top Departments (1.5+ Points)</button>
         <button class="sp-tab" data-sp-view="sp-all">All Departments</button>
         <button class="sp-tab" data-sp-view="sp-prizes">Recipients by Prize</button>
@@ -1047,7 +1047,7 @@
     <div id="sp-view-sp-top" class="sp-panel active">
         <div class="pa-toolbar">
             <div>
-                <h2>Top Departments (1.5+ Points)</h2>
+                <h2>Top Departments (1.5+ Sanders Points)</h2>
                 <div class="pa-meta" id="sp-top-meta"></div>
             </div>
             <button class="pa-btn" id="sp-toggle-all">Expand all faculty</button>
@@ -1065,7 +1065,7 @@
             <tbody id="sp-tbody-top"></tbody>
         </table>
         <div class="pa-callout">
-            <p><strong>See the full field:</strong> Every department with at least one current faculty member holding one of these recognitions, and every recognized essay or article by prize and year.</p>
+            <p><strong>See the full field:</strong> Every department with at least one current faculty member holding a Sanders recognition, and every recognized essay by prize and year.</p>
             <div class="pa-callout-btns">
                 <button class="pa-btn" data-sp-jump="sp-all">All Departments →</button>
                 <button class="pa-btn pa-btn-dark" data-sp-jump="sp-prizes">Recipients by Prize →</button>
@@ -1112,7 +1112,7 @@
         <div class="pa-vol-grid" id="sp-prize-grid"></div>
     </div>
 
-    <p class="pa-meta">Prize data current as of {{as_of}}.</p>
+    <p class="pa-meta">Sanders data current as of {{as_of}}.</p>
 
 </div><!-- end #section-sanders -->
 
@@ -1140,7 +1140,7 @@
         </div>
     </div>
     <table class="pa-table">
-        <thead><tr><th>Department</th><th class="pa-num">Gourmet Rank, English-Speaking World</th><th class="pa-num">Combined Range</th><th class="pa-num">Difference</th><th>Cycles · PA · Essays · Books · Cited</th></tr></thead>
+        <thead><tr><th>Department</th><th class="pa-num">Gourmet Rank, English-Speaking World</th><th class="pa-num">Combined Range</th><th class="pa-num">Difference</th><th>Cycles · PA · Sanders · Books · Cited</th></tr></thead>
         <tbody id="g-gaps"></tbody>
     </table>
 
@@ -1199,7 +1199,7 @@
         </div>
     </div>
     <table class="pa-table">
-        <thead><tr><th>Department</th><th class="pa-num">Combined Range</th><th class="pa-num">APDA Order</th><th class="pa-num">APDA Rate</th><th>Cycles · PA · Essays · Books · Cited</th></tr></thead>
+        <thead><tr><th>Department</th><th class="pa-num">Combined Range</th><th class="pa-num">APDA Order</th><th class="pa-num">APDA Rate</th><th>Cycles · PA · Sanders · Books · Cited</th></tr></thead>
         <tbody id="a-diffs"></tbody>
     </table>
 
@@ -1249,7 +1249,7 @@
         <p>I should admit that this motive is partly self-serving. I’m at the University of Maryland, College Park, and I wanted a way to show administrators that my department is even better than it looks on existing rankings. Those rankings are mostly reputational, and reputational rankings are slow to register change. They reflect what evaluators already know about a faculty, which is often work done years earlier, so a department that has hired well recently can wait a long time before its standing catches up. Evaluators tend to hold on to settled impressions of which departments are strong, and those impressions change slowly even when the work coming out of a department doesn’t. Counting recent, public markers of research avoids some of that lag, which means a dean looking at this site gets a more current picture than a reputational survey can give. I suspect other departments are in the same position.</p>
 
         <h2>For Prospective Graduate Students</h2>
-        <p>Someone applying to PhD programs mostly wants to know where good work is being done and who they’d be working with. Every record here credits people at their current departments, so the lists double as a rough guide to where the people publishing in Phil Review or winning essay prizes are now.</p>
+        <p>Someone applying to PhD programs mostly wants to know where good work is being done and who they’d be working with. Every record here credits people at their current departments, so the lists double as a rough guide to where the people publishing in Phil Review or winning Sanders prizes are now.</p>
         <p>That’s only part of what matters, though. Nothing on this site says how well a department advises its students or how they fare on the job market. It says nothing about funding or about what it’s like to be there day to day. A department’s own placement page, the data collected by <a class="journal-link" href="https://placementdata.com">APDA</a>, and conversations with current grad students will tell an applicant far more about those things than anything on this site can. The page <a class="journal-link" href="#apda" onclick="showMainSection('apda'); return false;">Compared with APDA Placement</a> looks at how the two line up.</p>
 
         <h2>For Fun</h2>
@@ -1273,7 +1273,7 @@
         <header>
             <h1>Book Prizes</h1>
             <div class="description">
-                <p>The other four sources all track articles. But much of the field’s most valued work appears in books, so this page tallies six peer-judged book prizes awarded from {{first_year}} to {{bk_last}}. Each recipient’s current department earns the credit, scored just as on the Essay and Article Prizes page, and the tally counts as one of the site’s five sources.</p>
+                <p>The other four sources all track articles. But much of the field’s most valued work appears in books, so this page tallies six peer-judged book prizes awarded from {{first_year}} to {{bk_last}}. Each recipient’s current department earns the credit, scored just as on the Sanders page, and the tally counts as one of the site’s five sources.</p>
             </div>
         </header>
     </div>
@@ -1314,11 +1314,11 @@
         <h2>How the Tally Works</h2>
         <ul style="margin: 0; padding-left: 1.2rem;">
             <li><strong>Window:</strong> Prizes awarded from {{first_year}} to {{bk_last}}. {{book_window_note}}</li>
-            <li><strong>Points:</strong> A win earns 1 point and an honorable mention earns ½. Each co-author earns full credit, as with the essay and article prizes. A book that wins two prizes earns credit for both.</li>
+            <li><strong>Points:</strong> A win earns 1 point and an honorable mention earns ½. Each co-author earns full credit, as with the Sanders prizes. A book that wins two prizes earns credit for both.</li>
             <li><strong>Affiliations:</strong> Credit follows each recipient’s current post, under the same rule as the rest of the site. A joint appointment in philosophy, or a formal membership in a university’s philosophy faculty, counts. Courtesy, affiliate, and associated listings do not.</li>
             <li><strong>Departments:</strong> Departments of history and philosophy of science count as departments in their own right, so Pittsburgh’s HPS department is listed apart from its philosophy department. Philosophers of science and historians of philosophy based in research institutes and laboratories are credited to their host university when it grants a PhD in philosophy.</li>
             <li><strong>No credit:</strong> Recipients who are emeritus, deceased, without a current academic post, outside philosophy, or in departments without a PhD program earn no credit. They still appear in the list of recipients with the reason noted.</li>
-            <li><strong>Sanders prizes:</strong> The APA Sanders Book Prize is separate from the Marc Sanders Foundation essay prizes counted on the Essay and Article Prizes page, so no award is counted twice.</li>
+            <li><strong>Sanders prizes:</strong> The APA Sanders Book Prize is separate from the Marc Sanders Foundation essay prizes counted on the Sanders page, so no award is counted twice.</li>
             <li><strong>Gittler Award:</strong> The award recognizes a scholarly contribution and not only a book. Every recipient since 2009 was cited for a book.</li>
         </ul>
     </section>
@@ -1371,7 +1371,7 @@
         <ul style="margin: 0; padding-left: 1.2rem;">
             <li><strong>Source:</strong> Brian Weatherson, <a class="journal-link" href="https://brian.weatherson.org/quarto/blog/top-ten/top-ten.html">“Most Cited Articles at the Time”</a> ({{weatherson_date}}). For each year, Weatherson lists the ten or so articles published in the previous ten years with the most citations in about a hundred philosophy journals indexed by Web of Science. Ties can push a list past ten.</li>
             <li><strong>Window:</strong> Lists for {{first_year}} through {{ct_last}}, the last year Weatherson covers. Only articles published in 2007 or later count, to match the window of the site’s other sources. Earlier articles on those lists are shown but earn no credit.</li>
-            <li><strong>Points:</strong> Each article on any of these lists earns 1 point, however many years it stayed on them. Each co-author earns full credit, as with the essay, article, and book prizes. The lists give neither citation counts nor an order within a year, so neither figures in the scoring.</li>
+            <li><strong>Points:</strong> Each article on any of these lists earns 1 point, however many years it stayed on them. Each co-author earns full credit, as with the Sanders and book prizes. The lists give neither citation counts nor an order within a year, so neither figures in the scoring.</li>
             <li><strong>Affiliations:</strong> Credit follows each author’s current post, under the same rule as the rest of the site. Authors who are emeritus, deceased, without a current academic post, or in departments without a PhD program earn no credit.</li>
         </ul>
     </section>
@@ -1683,17 +1683,7 @@
     const SP_CREDITS = {{json:SP_CREDITS}};
     const SP_POINTS = { "Winner": 1, "Runner-up": 0.5, "Honorable mention": 0.5 };
     const SP_PRIZE_ORDER = ["Metaethics", "Epistemology", "Metaphysics", "Philosophy of Mind",
-        "Philosophy of Religion", "Political Philosophy", "Early Modern Philosophy",
-        "APA Article Prize", "Berger Prize", "Danto/ASA Prize", "Stephen J. White Prize"];
-    const SP_PRIZE_LABEL = {
-        "Metaethics": "Sanders · Metaethics", "Epistemology": "Sanders · Epistemology",
-        "Metaphysics": "Sanders · Metaphysics", "Philosophy of Mind": "Sanders · Philosophy of Mind",
-        "Philosophy of Religion": "Sanders · Philosophy of Religion", "Political Philosophy": "Sanders · Political Philosophy",
-        "Early Modern Philosophy": "Sanders · Early Modern Philosophy",
-        "APA Article Prize": "APA · Article Prize", "Berger Prize": "APA · Berger Prize (Philosophy of Law)",
-        "Danto/ASA Prize": "APA · Danto/ASA Prize (Aesthetics)", "Stephen J. White Prize": "APA · Stephen J. White Prize"
-    };
-    const spLabel = z => SP_PRIZE_LABEL[z] || z;
+        "Philosophy of Religion", "Political Philosophy", "Early Modern Philosophy"];
     const SP_THRESHOLD = 1.5;
 
     SURNAME_OVERRIDES["Verónica Gómez Sánchez"] = "Gómez Sánchez";
@@ -1746,7 +1736,7 @@
 
     function spAwardLine(a) {
         const tag = a.r === "Winner" ? "" : ` <span class="sp-rec-tag">${a.r}</span>`;
-        return `<li>${spLabel(a.z)}, ${a.y}${tag}</li>`;
+        return `<li>${a.z}, ${a.y}${tag}</li>`;
     }
 
     function spDrawer(facultyList) {
@@ -1850,7 +1840,7 @@
                 .filter(c => {
                     if (!q) return true;
                     const dept = spPeople.get(c.p).d || "";
-                    return spLabel(prize).toLowerCase().includes(q) || c.p.toLowerCase().includes(q) ||
+                    return prize.toLowerCase().includes(q) || c.p.toLowerCase().includes(q) ||
                         String(c.y).includes(q) || dept.toLowerCase().includes(q);
                 });
             if (!entries.length) return "";
@@ -1858,7 +1848,7 @@
             return `
                 <div class="pa-vol-card">
                     <div class="pa-vol-head">
-                        <span>${spLabel(prize)}</span>
+                        <span>${prize}</span>
                         <span class="pa-vol-year">Since ${first}</span>
                     </div>
                     <ul class="pa-vol-list">
@@ -1921,7 +1911,7 @@
     const AGG_SOURCES = {
         cycle:   { totals: CYCLE_TOTALS, label: "The Cycle" },
         pa:      { totals: PA_TOTALS,    label: "Philosopher’s Annual" },
-        sanders: { totals: SP_TOTALS,    label: "Essay and Article Prizes" },
+        sanders: { totals: SP_TOTALS,    label: "Sanders Prizes" },
         books:   { totals: BOOK_TOTALS,  label: "Book Prizes" },
         cites:   { totals: CITE_TOTALS,  label: "Citations" }
     };
@@ -1993,7 +1983,7 @@
     // ---- Front-page drawers: who earns each source's credit, and what moves the range.
     const RB_LINK = { cycle: "cycle", pa: "phil-annual", sanders: "sanders", books: "books", cites: "cites" };
     const ordN = n => { const s = ["th", "st", "nd", "rd"], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); };
-    const RB_PROSE = { cycle: "the Cycle", pa: "<em>The Philosopher’s Annual</em>", sanders: "the essay and article prizes", books: "the book prizes", cites: "citations" };
+    const RB_PROSE = { cycle: "the Cycle", pa: "<em>The Philosopher’s Annual</em>", sanders: "the Sanders prizes", books: "the book prizes", cites: "citations" };
     function rbPeople(dept) {
         const list = (pairs, unit, fmt) => pairs.sort((a, b) => (b[1] - a[1]) || getSurname(a[0]).localeCompare(getSurname(b[0])))
             .map(([n, v]) => `${getSurname(n)} (${fmt ? fmt(v) : v} ${v === 1 || v === 0.5 ? unit : unit + "s"})`).join(", ");
@@ -2139,7 +2129,7 @@
         { key: "pa", section: "phil-annual", unit: "credits",
           text: "Selections among the ten best articles of the year in <em>The Philosopher’s Annual</em>, for the literature of {{pa_years}}." },
         { key: "sanders", section: "sanders", unit: "points",
-          text: "Winners, runners-up, and honorable mentions of the Marc Sanders Foundation’s seven essay prizes, {{sp_first}}–{{sp_last}}, and of four APA prizes for published articles." },
+          text: "Winners, runners-up, and honorable mentions of the Marc Sanders Foundation’s seven essay prizes, {{sp_first}}–{{sp_last}}." },
         { key: "books", section: "books", unit: "points",
           text: "Winners and honorable mentions of six peer-judged book prizes in philosophy, including the APA, Lakatos, and <em>JHP</em> prizes, {{first_year}}–{{bk_last}}." },
         { key: "cites", section: "cites", unit: "articles",
@@ -2228,7 +2218,7 @@
             [fmt2(rho.all), "Rank correlation, combined"],
             [fmt2(rho.pa), "Philosopher’s Annual alone"],
             [fmt2(rho.cycle), "Cycle alone"],
-            [fmt2(rho.sanders), "Essay prizes alone"],
+            [fmt2(rho.sanders), "Sanders alone"],
             [fmt2(rho.books), "Book prizes alone"],
             [fmt2(rho.cites), "Citations alone"],
             [`${shared9.length} / ${gTop9.length}`, "Gourmet top 9 with a median of 9 or better"],
@@ -2767,7 +2757,7 @@
         const pr = (a, b) => gSpearman(AGG_DEPTS.map(d => AGG_SOURCES[a].totals[d] || 0), AGG_DEPTS.map(d => AGG_SOURCES[b].totals[d] || 0)).toFixed(2);
         (document.getElementById("c-rho-text") || {}).textContent =
             `Across all ${agg.length} departments in the aggregate, the rank correlation between this tally and the other four sub-rankings combined is ${rho.toFixed(2)}. ` +
-            `Taken one at a time, it tracks the Cycle (${pr("cites", "cycle")}) and The Philosopher’s Annual (${pr("cites", "pa")}) about as closely as those two track each other (${pr("cycle", "pa")}), and the essay-prize and book rankings much less (${pr("cites", "sanders")} and ${pr("cites", "books")}).` +
+            `Taken one at a time, it tracks the Cycle (${pr("cites", "cycle")}) and The Philosopher’s Annual (${pr("cites", "pa")}) about as closely as those two track each other (${pr("cycle", "pa")}), and the Sanders and book rankings much less (${pr("cites", "sanders")} and ${pr("cites", "books")}).` +
             (fresh.length ? ` ${join(fresh)} ${fresh.length > 1 ? "have" : "has"} no credit on any other sub-ranking.` : "");
 
         const stats = [
