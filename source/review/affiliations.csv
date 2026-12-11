@@ -17,6 +17,7 @@ Yoaav Isaacs,Baylor,,philosophers_annual
 Olivier Roy,Bayreuth,,philosophers_annual
 Alva Noë,Berkeley,,book_prizes
 Ezra Rubenstein,Berkeley,,philosophers_annual; sanders_prizes
+Johann Frick,Berkeley,,sanders_prizes
 John MacFarlane,Berkeley,,citations
 Niko Kolodny,Berkeley,,citations
 Seth Yalcin,Berkeley,,philosophers_annual
@@ -33,6 +34,7 @@ Michael Forster,Bonn,,philosophers_annual
 Jean-Luc Solère,Boston College,,philosophers_annual
 Paul Katsafanas,Boston University,,philosophers_annual
 Jason Konek,Bristol,,sanders_prizes
+Rebecca Buxton,Bristol,,sanders_prizes
 Samir Okasha,Bristol,,book_prizes; philosophers_annual
 C. S. Jenkins,British Columbia,,citations
 Dominic McIver Lopes,British Columbia,,book_prizes
@@ -63,7 +65,9 @@ Raphaële Andrault,ENS de Lyon,,book_prizes
 Berislav Marušić,Edinburgh,,book_prizes; philosophers_annual; sanders_prizes
 Mahrad Almotahari,Edinburgh,,sanders_prizes
 Mazviita Chirimuuta,Edinburgh,,book_prizes
+Michael Cholbi,Edinburgh,,sanders_prizes
 Michela Massimi,Edinburgh,,book_prizes
+Suilin Lavelle,Edinburgh,,sanders_prizes
 Ada Bronowski,Erasmus Rotterdam,,book_prizes
 Cameron Buckner,Florida,,sanders_prizes
 Alfred Mele,Florida State,,book_prizes
@@ -95,6 +99,8 @@ Bradford Cokelet,Kansas,,philosophers_annual
 Eileen Nutting,Kansas,,sanders_prizes
 Tim Sundell,Kentucky,,citations
 Elselijn Kingma,King's College London,,philosophers_annual
+Lucy McDonald,King's College London,,sanders_prizes
+Massimo Renzo,King's College London,,sanders_prizes
 Christian List,LMU Munich,,book_prizes; citations
 Hannes Leitgeb,LMU Munich,,philosophers_annual
 Alex Voorhoeve,LSE,,philosophers_annual
@@ -103,7 +109,6 @@ Liam Kofi Bright,LSE,,philosophers_annual
 Remco Heesen,LSE,,philosophers_annual
 Richard Bradley,LSE,,philosophers_annual
 Alison Stone,Lancaster,,book_prizes
-Leonie Smith,Lancaster,,sanders_prizes
 Graham Bex-Priestley,Leeds,,sanders_prizes
 J. Robert G. Williams,Leeds,,sanders_prizes
 Caspar Jacobs,Leiden,,philosophers_annual
@@ -116,6 +121,7 @@ Roger White,MIT,,citations; philosophers_annual
 Sally Haslanger,MIT,,book_prizes; philosophers_annual
 Sam Berstler,MIT,,philosophers_annual
 Mark Alfano,Macquarie University,,philosophers_annual
+Emily Caddick Bourne,Manchester,,sanders_prizes
 Alexander Williams,Maryland,,philosophers_annual
 Fabrizio Cariani,Maryland,,philosophers_annual
 Hallie Liberto,Maryland,,book_prizes
@@ -176,6 +182,7 @@ Richard Pettigrew,Oxford,,philosophers_annual
 Simon Shogry,Oxford,,philosophers_annual
 Thomas Sinclair,Oxford,,sanders_prizes
 Igor Douven,Paris 1,,cyclers
+Sebastian Sunday Grève,Peking,,sanders_prizes
 Daniel Wodak,Penn,,philosophers_annual; sanders_prizes
 Errol Lord,Penn,,sanders_prizes
 Jennifer Morton,Penn,,philosophers_annual
@@ -202,11 +209,11 @@ Susanna Schellenberg,Rutgers,,book_prizes
 Ted Sider,Rutgers,,cyclers
 Jonathan Jacobs,Saint Louis,,sanders_prizes
 Han Sungil,Seoul National,,sanders_prizes
+Chong-Ming Lim,Sheffield,,sanders_prizes
 T. Ryan Byerly,Sheffield,,sanders_prizes
 Fiona Woollard,Southampton,,philosophers_annual
 Aaron Cotnoir,St Andrews,,sanders_prizes
 Greg Restall,St Andrews,,philosophers_annual
-Jade Fletcher,St Andrews,,sanders_prizes
 Justin D’Ambrosio,St Andrews,,cyclers
 Mara van der Lugt,St Andrews,,book_prizes
 Theron Pummer,St Andrews,,philosophers_annual
@@ -217,6 +224,7 @@ Peter Godfrey-Smith,Sydney (HPS),,book_prizes
 Erica Shumener,Syracuse,,sanders_prizes
 Janice Dowell,Syracuse,,sanders_prizes
 Sabina Leonelli,TU Munich,,book_prizes
+Mariam Thalos,Tennessee,,sanders_prizes
 Christopher Menzel,Texas A&M,,philosophers_annual
 Jordan Lavender,Texas A&M,,sanders_prizes
 Andrew Y. Lee,Toronto,,sanders_prizes
@@ -234,6 +242,7 @@ Michael Caie,Toronto,,philosophers_annual
 Owen Ware,Toronto,,philosophers_annual
 Stephen Menn,Toronto,,philosophers_annual
 Dilip Ninan,Tufts,,philosophers_annual
+Georgi Gardiner,Tulane,,sanders_prizes
 Cody Gilmore,UC Davis,,sanders_prizes
 Cailin O'Connor,UC Irvine,,philosophers_annual
 Duncan Pritchard,UC Irvine,,citations
@@ -283,11 +292,11 @@ Miriam Schoenfield,UT Austin,,citations; cyclers; sanders_prizes
 Nils Franzén,Umeå,,sanders_prizes
 Conor Mayo-Wilson,University of Washington,,philosophers_annual
 C. Thi Nguyen,Utah,,book_prizes; philosophers_annual; sanders_prizes
+Jesse Mulder,Utrecht,,sanders_prizes
 Catarina Dutilh Novaes,VU Amsterdam,,book_prizes
 Karen Ng,Vanderbilt,,book_prizes
 Simon Keller,Victoria (Wellington),,book_prizes
 Paulina Sliwa,Vienna,,philosophers_annual; sanders_prizes
-Dee Payton,Virginia,,sanders_prizes
 Elizabeth Barnes,Virginia,,philosophers_annual; sanders_prizes
 Ross P. Cameron,Virginia,,sanders_prizes
 Trenton Merricks,Virginia,,cyclers
@@ -310,7 +319,9 @@ Gideon Yaffe,Yale,Yale Law School; also Professor of Philosophy,sanders_prizes
 Joshua Knobe,Yale,,citations; philosophers_annual
 L. A. Paul,Yale,,book_prizes
 Tamar Gendler,Yale,,citations; philosophers_annual
+Thomas Pogge,Yale,,sanders_prizes
 Matthew Leisinger,York (Canada),,sanders_prizes
+Adam Hosein,,Northeastern (no PhD program),sanders_prizes
 Adam Kern,,University of San Diego (no PhD program),sanders_prizes
 Adrienne Martin,,Claremont McKenna (no PhD program),book_prizes
 Alex Zakaras,,"Political Science, University of Vermont",sanders_prizes
@@ -321,7 +332,10 @@ Brad Saad,,"Research post, not a faculty appointment",sanders_prizes
 Brian Epstein,,Tufts (no PhD program),book_prizes
 Cara Nine,,"UNC Chapel Hill, Political Science",book_prizes
 Carla Merino-Rajme,,University of Delaware (no PhD program),sanders_prizes
+Carol Hay,,UMass Lowell (no PhD program),sanders_prizes
+Christopher Joseph An,,Current post not found,sanders_prizes
 Christy Mag Uidhir,,"Resigned from Houston, 2026",book_prizes
+Craig Bourne,,Hertfordshire; outside the departments the site tracks,sanders_prizes
 Daniel Hausman,,Emeritus,book_prizes
 Daniel Smyth,,Wesleyan (no PhD program),book_prizes
 David A. Reidy,,Emeritus,sanders_prizes
@@ -333,11 +347,13 @@ Dennis Whitcomb,,Western Washington University (no PhD program),sanders_prizes
 Diana Raffman,,Emerita,book_prizes
 Douglas Edwards,,Utica (no PhD program),book_prizes
 Dustin Locke,,Claremont McKenna College (no PhD program),sanders_prizes
+Edward Lamb,,Current post not found,sanders_prizes
 Elliott Sober,,Emeritus,book_prizes; philosophers_annual
 Eric Marcus,,Auburn University (no PhD program),sanders_prizes
 Fabian Wendt,,"Smith Institute, Chapman University (not a philosophy department)",sanders_prizes
 Frederick C. Beiser,,Emeritus,book_prizes
 Gabriel Watts,,Current post not found,sanders_prizes
+Gerald Gaus,,Died 2020,sanders_prizes
 Glenn Parsons,,Toronto Metropolitan (no PhD program),book_prizes
 Graeme A. Forbes,,No current academic post found; left Kent in 2022,sanders_prizes
 Gregg D. Caruso,,SUNY Corning (no PhD program),book_prizes
@@ -350,19 +366,23 @@ Jeppe von Platz,,University of Richmond (no PhD program),sanders_prizes
 John Dyck,,Mississippi State University (no PhD program),sanders_prizes
 John Keller,,Niagara University (no PhD program),sanders_prizes
 John Oberdiek,,Rutgers Law School (associate graduate faculty in philosophy only),sanders_prizes
+Jonas Faria Costa,,Current post not found,sanders_prizes
 Josef Stern,,Emeritus,book_prizes
 Joshua Alexander,,Siena College (no PhD program),citations
 Joshua DiPaolo,,Cal State Fullerton (no PhD program),sanders_prizes
 Joshua Spencer,,UW–Milwaukee (no PhD program),sanders_prizes
+José Gusmão Rodrigues,,Graduate student,sanders_prizes
 Keith Hyams,,"Politics and International Studies, University of Warwick",sanders_prizes
 Kenneth L. Pearce,,James Madison University (no PhD program),sanders_prizes
 Kenneth Walden,,Dartmouth College (no PhD program),philosophers_annual; sanders_prizes
 Keren Gorodeisky,,Auburn University (no PhD program),sanders_prizes
 Kevin Vallier,,University of Toledo (no PhD program),sanders_prizes
 Lindsay Brainard,,University of Alabama at Birmingham (no PhD program),sanders_prizes
+Martin Pleitz,,Current post not found,sanders_prizes
 Mathieu Rees,,Current post not found,sanders_prizes
 Meghan Page,,Loyola University Maryland (no PhD program),sanders_prizes
 Melissa Lane,,Princeton Politics; associated faculty in Philosophy,book_prizes
+Mica Rapstine,,"Postdoctoral post, not a faculty appointment",sanders_prizes
 Michael Fara,,No current academic post found,citations
 Michael Moriarty,,Emeritus in French studies,book_prizes
 Michael Newall,,"Kent, History of Art",book_prizes
@@ -371,6 +391,7 @@ Michele Odisseas Impagnatiello,,Current post not found,sanders_prizes
 Nicholas Shea,,"Institute of Philosophy, London (no philosophy PhD program)",book_prizes
 Nick Kroll,,Franklin & Marshall College (no PhD program),sanders_prizes
 Nick Riggle,,University of San Diego (no PhD program),philosophers_annual; sanders_prizes
+Nikhil Venkatesh,,"Research fellowship, not a faculty appointment",sanders_prizes
 Paul Audi,,Union College (no PhD program),citations
 Paul Guyer,,Emeritus,book_prizes
 Paul Russell,,Emeritus,book_prizes
@@ -378,6 +399,7 @@ Peter Kivy,,Died 2017,book_prizes
 Peter Lamarque,,Emeritus,book_prizes
 Peter R. Anstey,,"Australian Catholic, Western Civilisation Program",book_prizes
 Philip Swenson,,William & Mary (no PhD program),sanders_prizes
+Renee Rushing,,Graduate student,sanders_prizes
 Richard Healey,,Emeritus,book_prizes
 Richard T. W. Arthur,,Emeritus,book_prizes
 Robert Sugden,,"East Anglia, Economics",book_prizes
@@ -387,16 +409,17 @@ Sanford Shieh,,Wesleyan (no PhD program),book_prizes
 Sara Protasi,,Puget Sound (no PhD program),book_prizes
 Sarah Elizabeth Lewis,,"Harvard, History of Art and Architecture",sanders_prizes
 Scott Dixon,,Lawrence University (no PhD program),sanders_prizes
+Sina Talachian,,Graduate student,sanders_prizes
 Stacey Swain,,No current academic post found,citations
+Stefan Rinner,,"Duisburg-Essen research post, not a faculty appointment",sanders_prizes
 Stephen Stich,,Emeritus,book_prizes
 Ted Poston,,University of South Alabama (no PhD program),sanders_prizes
 Terence Cuneo,,Vermont (no PhD program),book_prizes
 Terence Irwin,,Emeritus,book_prizes
 Theodore Gracyk,,Minnesota State Moorhead (no PhD program),book_prizes
 Thomas Pradeu,,"CNRS immunology lab, University of Bordeaux (no philosophy PhD program)",book_prizes
+Thomas Raleigh,,Luxembourg; outside the departments the site tracks,sanders_prizes
 Troy Cross,,Reed College (no PhD program),sanders_prizes
-Tuomas Vesterinen,,"Postdoctoral scholar, Stanford anthropology (not a philosophy appointment)",sanders_prizes
 Whitney Davis,,"Berkeley, History of Art",book_prizes
 Wolfgang Spohn,,Emeritus,book_prizes
-Ying Huang,,"Union College, visiting (no PhD program)",sanders_prizes
 Yuriko Saito,,Rhode Island School of Design,book_prizes

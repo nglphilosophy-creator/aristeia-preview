@@ -683,7 +683,7 @@
         <header>
             <h1>Recognized Research in Philosophy</h1>
             <div class="description">
-                <p>Recognized Research in Philosophy (RRIP) is a guide to where recognized research is being done among PhD-granting philosophy departments. It tracks five public markers of standout published work, namely, complete cycles of articles in the five leading generalist journals, selections in <em>The Philosopher’s Annual</em>, essay and article prizes from the Marc Sanders Foundation and the APA, six major book prizes, and places on yearly lists of the most-cited recent articles. Each record credits a department by where its faculty work now, so credit moves with people when they change jobs. There’s no single right way to weigh these sources against one another, so rather than settle on one, the site reports what holds across many reasonable weightings. For a sense of scale, there are roughly {{field_size}} philosophy PhD programs in the English-speaking world. The <a class="journal-link" href="{{apda_url}}">most recent update</a> from the Academic Placement Data and Analysis project, which aims to cover every primarily English-language program, includes {{apda_programs}} of them. A department in the top 25 under every weighting is therefore in roughly the top {{top25_share}} of the field.</p>
+                <p>Recognized Research in Philosophy (RRIP) is a guide to where recognized research is being done among PhD-granting philosophy departments. It tracks five public markers of standout published work, namely, complete cycles of articles in the five leading generalist journals, selections in <em>The Philosopher’s Annual</em>, essay and article prizes from the Marc Sanders Foundation, the APA, and the Royal Institute of Philosophy, six major book prizes, and places on yearly lists of the most-cited recent articles. Each record credits a department by where its faculty work now, so credit moves with people when they change jobs. There’s no single right way to weigh these sources against one another, so rather than settle on one, the site reports what holds across many reasonable weightings. For a sense of scale, there are roughly {{field_size}} philosophy PhD programs in the English-speaking world. The <a class="journal-link" href="{{apda_url}}">most recent update</a> from the Academic Placement Data and Analysis project, which aims to cover every primarily English-language program, includes {{apda_programs}} of them. A department in the top 25 under every weighting is therefore in roughly the top {{top25_share}} of the field.</p>
             </div>
         </header>
     </div>
@@ -1020,14 +1020,14 @@
         <header>
             <h1>Essay and Article Prizes</h1>
             <div class="description">
-                <p>This page counts prizes awarded to single pieces of writing. The <a class="journal-link" href="https://marcsandersfoundation.org/sanders-prizes/">Marc Sanders Foundation</a> awards essay prizes in seven areas of philosophy, namely, metaethics, epistemology, metaphysics, philosophy of mind, philosophy of religion, political philosophy, and early modern philosophy. The <a class="journal-link" href="https://www.apaonline.org/page/prizes">American Philosophical Association</a> awards four prizes for published articles, namely, the Article Prize for younger scholars, the Fred Berger Memorial Prize in philosophy of law, the Arthur Danto/American Society for Aesthetics Prize, and the Stephen J. White Prize. The <a class="journal-link" href="https://www.isosonline.org/Essayprize">International Social Ontology Society</a> and the <em>Journal of Social Ontology</em> award a biennial essay prize for junior scholars. The page tallies, for each philosophy department, the prize points that its current faculty hold, counting from the first Sanders Metaphysics Prize in {{sp_first}} through the awards announced in {{sp_last}}.</p>
+                <p>This page counts prizes awarded to single pieces of writing. The <a class="journal-link" href="https://marcsandersfoundation.org/sanders-prizes/">Marc Sanders Foundation</a> awards essay prizes in seven areas of philosophy, namely, metaethics, epistemology, metaphysics, philosophy of mind, philosophy of religion, political philosophy, and early modern philosophy. The <a class="journal-link" href="https://www.apaonline.org/page/prizes">American Philosophical Association</a> awards five prizes for published articles, namely, the Article Prize for younger scholars, the Fred Berger Memorial Prize in philosophy of law, the Arthur Danto/American Society for Aesthetics Prize, the Stephen J. White Prize, and the Gregory Kavka/UC Irvine Prize in political philosophy. The <a class="journal-link" href="https://www.royalinstitutephilosophy.org/">Royal Institute of Philosophy</a> awards an annual essay prize. Prizes run by journals aren’t counted. The page tallies, for each philosophy department, the prize points that its current faculty hold, counting from the first Sanders Metaphysics Prize in {{sp_first}} through the awards announced in {{sp_last}}.</p>
             </div>
         </header>
 
         <section class="criteria-section" style="margin-bottom: 2rem;">
             <h2>Counting Rules</h2>
             <ul style="margin: 0; padding-left: 1.2rem;">
-                <li><strong>Window:</strong> Every winner, runner-up, and honorable mention listed on the foundation’s seven prize pages, {{sp_first}}–{{sp_last}}. The APA prizes count from 2007, or from the first award where that came later. The social ontology prize counts from its first award in 2016.</li>
+                <li><strong>Window:</strong> Every winner, runner-up, and honorable mention listed on the foundation’s seven prize pages, {{sp_first}}–{{sp_last}}. The APA and Royal Institute prizes count from 2007, or from the first award where that came later.</li>
                 <li><strong>Points:</strong> 1 point per winning essay or article and ½ point per runner-up or honorable mention. Each co-author of a recognized piece earns the same points as a sole author would.</li>
                 <li><strong>Active Faculty:</strong> Points count toward a department only when the recipient currently holds a full-time faculty post in a philosophy department. Recipients who are postdocs, who sit in other departments, or whose current post couldn’t be confirmed are listed but credited to no department.</li>
                 <li><strong>Joint Appointments:</strong> A joint appointment in philosophy, or a formal membership in a university’s philosophy faculty, counts even when the recipient’s primary post lies elsewhere. Courtesy, affiliate, and visiting listings do not count.</li>
@@ -1684,7 +1684,7 @@
     const SP_POINTS = { "Winner": 1, "Runner-up": 0.5, "Honorable mention": 0.5 };
     const SP_PRIZE_ORDER = ["Metaethics", "Epistemology", "Metaphysics", "Philosophy of Mind",
         "Philosophy of Religion", "Political Philosophy", "Early Modern Philosophy",
-        "APA Article Prize", "Berger Prize", "Danto/ASA Prize", "Stephen J. White Prize", "JSO/ISOS Essay Prize"];
+        "APA Article Prize", "Berger Prize", "Danto/ASA Prize", "Stephen J. White Prize", "Kavka Prize", "Royal Institute Essay Prize"];
     const SP_PRIZE_LABEL = {
         "Metaethics": "Sanders · Metaethics", "Epistemology": "Sanders · Epistemology",
         "Metaphysics": "Sanders · Metaphysics", "Philosophy of Mind": "Sanders · Philosophy of Mind",
@@ -1692,7 +1692,8 @@
         "Early Modern Philosophy": "Sanders · Early Modern Philosophy",
         "APA Article Prize": "APA · Article Prize", "Berger Prize": "APA · Berger Prize (Philosophy of Law)",
         "Danto/ASA Prize": "APA · Danto/ASA Prize (Aesthetics)", "Stephen J. White Prize": "APA · Stephen J. White Prize",
-        "JSO/ISOS Essay Prize": "Journal of Social Ontology · ISOS Essay Prize"
+        "Kavka Prize": "APA · Kavka/UC Irvine Prize (Political Philosophy)",
+        "Royal Institute Essay Prize": "Royal Institute of Philosophy · Essay Prize"
     };
     const spLabel = z => SP_PRIZE_LABEL[z] || z;
     const SP_THRESHOLD = 1.5;
@@ -2140,7 +2141,7 @@
         { key: "pa", section: "phil-annual", unit: "credits",
           text: "Selections among the ten best articles of the year in <em>The Philosopher’s Annual</em>, for the literature of {{pa_years}}." },
         { key: "sanders", section: "sanders", unit: "points",
-          text: "Winners, runners-up, and honorable mentions of the Marc Sanders Foundation’s seven essay prizes, {{sp_first}}–{{sp_last}}, and of four APA prizes for published articles, and of the social ontology essay prize." },
+          text: "Winners, runners-up, and honorable mentions of the Marc Sanders Foundation’s seven essay prizes, {{sp_first}}–{{sp_last}}, of five APA prizes for published articles, and of the Royal Institute of Philosophy’s essay prize." },
         { key: "books", section: "books", unit: "points",
           text: "Winners and honorable mentions of six peer-judged book prizes in philosophy, including the APA, Lakatos, and <em>JHP</em> prizes, {{first_year}}–{{bk_last}}." },
         { key: "cites", section: "cites", unit: "articles",
